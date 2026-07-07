@@ -1,0 +1,6 @@
+com\ues\backend\service\EstudianteService.class
+com\ues\backend\builder\EstudianteBuilder.class
+com\ues\backend\model\Estudiante.class
+com\ues\backend\dto\EstudianteRequest.class
+com\ues\backend\UesBackendApplication.class
+com\ues\backend\controller\EstudianteController.class
